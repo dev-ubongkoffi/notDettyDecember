@@ -1,5 +1,5 @@
 
-public class  {
+public class DinnerMenu1 {
 
     public static int ridersPay(int deliveries) {
 
