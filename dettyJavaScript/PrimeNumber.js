@@ -1,0 +1,15 @@
+const prompt = require('prompt-sync')();
+
+let number =  Number (prompt("enter your number"));
+    
+          for(let int count=1; count<=number; count++){
+          
+              if(number%count !=0){
+              
+               console.log(count);
+                
+                
+        }
+
+}
+
